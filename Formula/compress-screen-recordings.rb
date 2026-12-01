@@ -1,9 +1,9 @@
 class CompressScreenRecordings < Formula
   desc "Automatically shrink macOS screen recordings on the Desktop with ffmpeg"
   homepage "https://github.com/amichaelyu/launchAgents/tree/main/compress-screen-recordings"
-  url "https://github.com/amichaelyu/launchAgents/archive/refs/tags/v1.0.0.tar.gz"
-  version "0.1.2"
-  sha256 "57c964167fddacfdc0a9427d3349316d0918ba56b9ad620c4d8d22f5cf6c2deb"
+  url "https://github.com/amichaelyu/launchAgents/archive/refs/tags/v1.4.0.tar.gz"
+  version "0.2.0"
+  sha256 "c83341fd2759c22494809b26359bcc7695c37df5588e9f2fe5152fdfd851b04d"
 
   depends_on "ffmpeg"
   depends_on :macos
