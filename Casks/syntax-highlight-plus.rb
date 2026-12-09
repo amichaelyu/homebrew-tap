@@ -1,6 +1,6 @@
 cask "syntax-highlight-plus" do
-  version "2.2.1"
-  sha256 "b3e5ebcedee7dc98856d1ffccdeab4851b51a5a4a7fb9af23a90aa5fc91219c7"
+  version "2.2.2"
+  sha256 "20a66a704d1302224756211060345b0b9d1201d94ebb97c13a581ee4f3439258"
 
   url "https://github.com/amichaelyu/SourceCodeSyntaxHighlight/releases/download/v#{version}/Syntax-Highlight-#{version}-arm64.zip"
   name "Syntax Highlight Plus"
