@@ -10,6 +10,7 @@ brew install amichaelyu/tap/compress-screen-recordings
 brew install --cask amichaelyu/tap/skim
 brew install amichaelyu/tap/smb-autoreconnect
 brew install amichaelyu/tap/compute
+brew install amichaelyu/tap/wifi-portal
 ```
 
 **syntax-highlight-plus** — [Syntax Highlight](https://github.com/amichaelyu/SourceCodeSyntaxHighlight) fork with Markdown and LaTeX previews. Apple Silicon, notarized.
@@ -23,3 +24,5 @@ brew install amichaelyu/tap/compute
 **smb-autoreconnect** — [Keeps network shares mounted](https://github.com/amichaelyu/launchAgents/tree/main/smb-autoreconnect) and in the Finder sidebar: remounts them whenever their server is reachable and re-adds missing sidebar favorites. Run `brew services start smb-autoreconnect`, then connect to each share once in Finder.
 
 **compute** — [Agent-native job scheduler](https://github.com/amichaelyu/compute) that places jobs on Slurm clusters, CPU machines and paid GPU clouds, with a web dashboard and a skill file for agents. Builds the `computed` daemon from source; configure `~/.config/compute`, then `brew services start compute`.
+
+**wifi-portal** — [Accepts Wi-Fi sign-in pages](https://github.com/amichaelyu/launchAgents/tree/main/wifi-portal) (captive portals) that only want you to agree to their terms: ticks the "I agree" boxes and presses accept/connect in a hidden WebKit view. Never types or pays. Run `wifi-portal install-agent` after installing.
