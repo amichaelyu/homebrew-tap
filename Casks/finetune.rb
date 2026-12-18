@@ -1,6 +1,6 @@
 cask "finetune" do
-  version "1.9.3"
-  sha256 "8b4751e3f82a864253f19654a453fc195811b9dc74517312c272a357e6aca408"
+  version "1.9.4"
+  sha256 "7e7ee55e907615f8c07c9fb2fc807e9141d3e5b2233ee0f5ed99d20c77708842"
 
   url "https://github.com/amichaelyu/FineTune/releases/download/#{version}/FineTune.zip"
   name "FineTune"
