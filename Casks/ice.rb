@@ -1,6 +1,6 @@
 cask "ice" do
-  version "0.12.4"
-  sha256 "beb5e5f348ea20bc48dae0dd866b1a4fe138e692ba3feca92374e955e09dbd07"
+  version "0.12.5"
+  sha256 "077c434562424733dd8178f5125e755f7dd289a3c9ed900d914a602ff204f976"
 
   url "https://github.com/amichaelyu/Ice/releases/download/#{version}/Ice.zip"
   name "Ice"
