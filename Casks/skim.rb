@@ -1,6 +1,6 @@
 cask "skim" do
-  version "1.7.17.2"
-  sha256 "e60181793be9adee637210dd1efc4ec68fdeea892be91ddcb1e799bcc42c323b"
+  version "1.7.17.3"
+  sha256 "5177a6347612489e1fca7ecfd75648fe9080a71137c77e507a63b06401f144d4"
 
   url "https://github.com/amichaelyu/skim/releases/download/#{version}/Skim.zip"
   name "Skim"
