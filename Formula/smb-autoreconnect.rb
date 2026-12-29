@@ -3,7 +3,7 @@ class SmbAutoreconnect < Formula
   homepage "https://github.com/amichaelyu/launchAgents/tree/main/smb-autoreconnect"
   url "https://github.com/amichaelyu/launchAgents/archive/refs/tags/v1.7.1.tar.gz"
   version "0.7.1"
-  sha256 "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  sha256 "a03c100419cf50fe05d90a07c9c32210508cad0cc1439288bbb44bd69aeb1883"
 
   depends_on :macos
 
