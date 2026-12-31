@@ -1,9 +1,9 @@
 class SmbAutoreconnect < Formula
   desc "Keep network shares mounted and in the Finder sidebar"
   homepage "https://github.com/amichaelyu/launchAgents/tree/main/smb-autoreconnect"
-  url "https://github.com/amichaelyu/launchAgents/archive/refs/tags/v1.7.1.tar.gz"
-  version "0.7.1"
-  sha256 "a03c100419cf50fe05d90a07c9c32210508cad0cc1439288bbb44bd69aeb1883"
+  url "https://github.com/amichaelyu/launchAgents/archive/refs/tags/v1.7.2.tar.gz"
+  version "0.7.2"
+  sha256 "5dc8ce7bbde8467d3aa49cc22f2425b0ac01fe7ca2e1c54e6d028996222fe38d"
 
   depends_on :macos
 
